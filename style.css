@@ -1,0 +1,141 @@
+body {
+    background-image:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.4)),
+    url(https://media.discordapp.net/attachments/1327714776561746061/1435792022987604169/2025110608443713_5cff5cee28cc48ae943925b57a26db15.png?ex=690d4106&is=690bef86&hm=ca277870bfb9125d7f9025bc64f012df4219cd17b05ab07b707e15887e1ec68b&=&format=webp&quality=lossless&width=960&height=576);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center center;
+    background-position: center top;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    margin: 0;
+    min-height: 100vh;
+    height: 100vh;
+    align-items: flex-start;
+    overflow-y: hidden;
+    
+}
+
+h1{
+    font-family: 'Dancing Script', cursive;
+    font-size: 3.5em;
+    color: #ffffff;
+    text-align: center;
+    text-shadow: 
+       0 0 7px #fff,
+        0 0 1px #d80888,
+        0 0 21px #d80888,
+        0 0 15px #d80888,
+        0 0 10px #d80888;     
+    margin-bottom: 1px;
+}
+
+
+@media screen and (max-width: 767px) {
+    /* Reduz o tamanho da fonte para o celular */
+    h1 {
+        font-size: 3em;
+        
+        text-shadow: 
+             0 2px 0 #FF4FD9,
+            0 0 5px #fff, 
+            0 0px 10px #FF4FD9,
+            0 0 20px #FF4FD9;
+    }
+    
+    
+    .container {
+        padding: 1px; 
+    }
+}
+
+header p, header h2{
+    font-size: 1.em;
+}
+
+h2{
+    font-family:'Dancing Script', cursive;
+    font-size: 1cm;
+    color: #fff;
+    text-shadow: 
+    0 2px 1px #FF4FD9,
+    0 0 3px #fff,
+    0 0 2px #fff;
+    text-align: center;
+    margin: 1px;
+
+}
+
+
+.link-button{
+    display: block;  
+    font-family: "Bungee", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+}
+
+
+.profile-img {
+    margin: 20px;
+    width: 150px;
+    height: 150px;
+    object-position: center;
+    border-radius: 50%;  
+    box-shadow:
+        0 0 1px 2px #fff,      
+        0 0 2px #FF4FD9,     
+        0 0 21px #FF4FD9,      
+        0 0 15px #FF4FD9,      
+        0 0 10px #FF4FD9;
+}
+
+/* Estilo dos botões de link */
+.link-button {
+    width: 70%;
+    display: block;
+    color: #fff; /* Cor do texto */
+    background-color: #007bff; /* Cor de fundo padrão do botão */
+    padding: 15px 20px;
+    margin: 15px auto;
+    transition: background-color 0.3s ease, transform 0.1s; /* Transição suave */
+    border-radius: 10px; /* Bordas arredondadas */
+    font-weight: bold;
+    font-size: 1.2em;
+    text-decoration: none;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 
+    0 0 5px  rgb(233, 64, 210),
+    0 0 6px rgba(235, 231, 236),
+    0 0 7px rgba(235, 231, 236);
+}
+
+/* Efeito ao passar o mouse */
+.link-button:hover {
+    background-color: #700c6b; 
+    transform: translateY(-3px); 
+}
+
+
+.Youtube {
+    background-color: #ff00;
+}
+
+.instagram {
+    background-color: #ff00;
+}
+
+.tiktok {
+    background-color: #ff00;
+}
